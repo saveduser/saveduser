@@ -2,13 +2,13 @@
   <img src="assets/profile-banner.svg" width="100%" alt="Jayaditya Gaikwad: developer, indie builder, curious mind" />
 </p>
 
-<h1 align="center">Jayaditya Gaikwad</h1>
+<!-- <h1 align="center">Jayaditya Gaikwad</h1>
 
 <p align="center">
   <code>developer</code> &nbsp;·&nbsp;
   <code>indie builder</code> &nbsp;·&nbsp;
   <code>curious mind</code>
-</p>
+</p> -->
 
 <p align="center">
   <samp>Building things, breaking things, learning along the way.</samp>
