@@ -61,8 +61,8 @@ Also experimenting with **Mojo**, AI and other things that catch my curiosity.
 ### `03 / GITHUB_STATS`
 
 <p align="center">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=saveduser&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saveduser&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 ### `04 / BEYOND_THE_CODE`
