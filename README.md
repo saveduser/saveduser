@@ -33,8 +33,6 @@ projects, and occasionally getting lost in technical rabbit holes.
 |:--|:--|
 | **ANCLP** | An umbrella for my software projects and experiments. |
 | **Utiloom** | Utility applications and tools for everyday use. |
-| **Mitra Gaadi** | A platform exploring local cab and fleet discovery. |
-| **Pie Games** | Game development, prototypes and interactive ideas. |
 
 ### `02 / TECH_STACK`
 
